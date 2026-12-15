@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1086 518" width="1086" height="518" font-family="Victor Mono, Menlo, 'DejaVu Sans Mono', monospace" font-size="14">
+<rect width="1086" height="518" rx="8" fill="#ffffff"/>
+<clipPath id="w"><rect width="1086" height="518" rx="8"/></clipPath>
+<g clip-path="url(#w)">
+
+<text x="47.60" y="70.70" fill="#884900" font-weight="bold" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">◆</text>
+<text x="64.40" y="70.70" fill="#000000" font-weight="bold" textLength="277.20" lengthAdjust="spacing" xml:space="preserve">Add retries to the webhook sender</text>
+<text x="341.60" y="70.70" fill="#000000" textLength="436.80" lengthAdjust="spacing" xml:space="preserve">            src/billing-api                Claude   </text>
+<text x="778.40" y="70.70" fill="#884900" font-weight="bold" textLength="75.60" lengthAdjust="spacing" xml:space="preserve">needs you</text>
+<text x="854.00" y="70.70" fill="#000000" textLength="151.20" lengthAdjust="spacing" xml:space="preserve">  $1.84   37%   2m</text>
+<rect x="64.40" y="77.00" width="218.40" height="21.00" fill="#ffffff"/>
+<text x="47.60" y="91.70" fill="#a60000" font-weight="bold" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">✗</text>
+<text x="64.40" y="91.70" fill="#000000" textLength="218.40" lengthAdjust="spacing" xml:space="preserve">Migrate the sessions table</text>
+<text x="282.80" y="91.70" fill="#000000" textLength="495.60" lengthAdjust="spacing" xml:space="preserve">                   src/billing-api                Claude   </text>
+<text x="778.40" y="91.70" fill="#a60000" font-weight="bold" textLength="50.40" lengthAdjust="spacing" xml:space="preserve">failed</text>
+<text x="828.80" y="91.70" fill="#000000" textLength="176.40" lengthAdjust="spacing" xml:space="preserve">     $0.62   21%   9m</text>
+<rect x="64.40" y="98.00" width="201.60" height="21.00" fill="#ffffff"/>
+<text x="47.60" y="112.70" fill="#005f5f" font-weight="bold" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">●</text>
+<text x="64.40" y="112.70" fill="#000000" textLength="201.60" lengthAdjust="spacing" xml:space="preserve">Fix flaky viewport tests</text>
+<text x="266.00" y="112.70" fill="#000000" textLength="512.40" lengthAdjust="spacing" xml:space="preserve">                     src/emacs-agents               Claude   </text>
+<text x="778.40" y="112.70" fill="#005f5f" font-weight="bold" textLength="58.80" lengthAdjust="spacing" xml:space="preserve">working</text>
+<text x="837.20" y="112.70" fill="#000000" textLength="176.40" lengthAdjust="spacing" xml:space="preserve">    $2.10   58%   now</text>
+<rect x="64.40" y="119.00" width="109.20" height="21.00" fill="#ffffff"/>
+<text x="47.60" y="133.70" fill="#005f5f" font-weight="bold" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">●</text>
+<text x="64.40" y="133.70" fill="#000000" textLength="109.20" lengthAdjust="spacing" xml:space="preserve">Review PR 482</text>
+<text x="173.60" y="133.70" fill="#000000" textLength="604.80" lengthAdjust="spacing" xml:space="preserve">                                src/control-plane              Claude   </text>
+<text x="778.40" y="133.70" fill="#005f5f" font-weight="bold" textLength="58.80" lengthAdjust="spacing" xml:space="preserve">working</text>
+<text x="837.20" y="133.70" fill="#000000" textLength="176.40" lengthAdjust="spacing" xml:space="preserve">    $0.97   44%   now</text>
+<rect x="64.40" y="140.00" width="193.20" height="21.00" fill="#ffffff"/>
+<text x="47.60" y="154.70" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">○</text>
+<text x="64.40" y="154.70" fill="#000000" textLength="193.20" lengthAdjust="spacing" xml:space="preserve">Write the release notes</text>
+<text x="257.60" y="154.70" fill="#000000" textLength="520.80" lengthAdjust="spacing" xml:space="preserve">                      src/docs                       Claude   </text>
+<text x="778.40" y="154.70" fill="#595959" textLength="42.00" lengthAdjust="spacing" xml:space="preserve">ready</text>
+<text x="820.40" y="154.70" fill="#000000" textLength="193.20" lengthAdjust="spacing" xml:space="preserve">      $0.31   12%   14m</text>
+
+<text x="47.60" y="175.70" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">–</text>
+<text x="64.40" y="175.70" fill="#595959" textLength="218.40" lengthAdjust="spacing" xml:space="preserve">Spike: tree-sitter queries</text>
+<text x="282.80" y="175.70" fill="#000000" textLength="495.60" lengthAdjust="spacing" xml:space="preserve">                   src/emacs-agents               Claude   </text>
+<text x="778.40" y="175.70" fill="#595959" textLength="67.20" lengthAdjust="spacing" xml:space="preserve">archived</text>
+<text x="845.60" y="175.70" fill="#000000" textLength="159.60" lengthAdjust="spacing" xml:space="preserve">   $0.44   18%   2h</text>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<text x="30.80" y="385.70" fill="#000000" font-weight="bold" textLength="25.20" lengthAdjust="spacing" xml:space="preserve">RET</text>
+<text x="64.40" y="385.70" fill="#595959" textLength="33.60" lengthAdjust="spacing" xml:space="preserve">open</text>
+<text x="123.20" y="385.70" fill="#000000" font-weight="bold" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">a</text>
+<text x="140.00" y="385.70" fill="#595959" textLength="25.20" lengthAdjust="spacing" xml:space="preserve">new</text>
+<text x="190.40" y="385.70" fill="#000000" font-weight="bold" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">x</text>
+<text x="207.20" y="385.70" fill="#595959" textLength="58.80" lengthAdjust="spacing" xml:space="preserve">archive</text>
+<text x="291.20" y="385.70" fill="#000000" font-weight="bold" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">u</text>
+<text x="308.00" y="385.70" fill="#595959" textLength="75.60" lengthAdjust="spacing" xml:space="preserve">unarchive</text>
+<text x="408.80" y="385.70" fill="#000000" font-weight="bold" textLength="16.80" lengthAdjust="spacing" xml:space="preserve">gA</text>
+<text x="434.00" y="385.70" fill="#595959" textLength="109.20" lengthAdjust="spacing" xml:space="preserve">show archived</text>
+<text x="568.40" y="385.70" fill="#000000" font-weight="bold" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">m</text>
+<text x="585.20" y="385.70" fill="#595959" textLength="33.60" lengthAdjust="spacing" xml:space="preserve">mark</text>
+<text x="644.00" y="385.70" fill="#000000" font-weight="bold" textLength="16.80" lengthAdjust="spacing" xml:space="preserve">gw</text>
+<text x="669.20" y="385.70" fill="#595959" textLength="33.60" lengthAdjust="spacing" xml:space="preserve">grid</text>
+
+<text x="30.80" y="406.70" fill="#000000" font-weight="bold" textLength="16.80" lengthAdjust="spacing" xml:space="preserve">gb</text>
+<text x="56.00" y="406.70" fill="#595959" textLength="100.80" lengthAdjust="spacing" xml:space="preserve">next blocked</text>
+<text x="182.00" y="406.70" fill="#000000" font-weight="bold" textLength="16.80" lengthAdjust="spacing" xml:space="preserve">gx</text>
+<text x="207.20" y="406.70" fill="#595959" textLength="75.60" lengthAdjust="spacing" xml:space="preserve">interrupt</text>
+<text x="308.00" y="406.70" fill="#000000" font-weight="bold" textLength="16.80" lengthAdjust="spacing" xml:space="preserve">gF</text>
+<text x="333.20" y="406.70" fill="#595959" textLength="33.60" lengthAdjust="spacing" xml:space="preserve">fork</text>
+<text x="392.00" y="406.70" fill="#000000" font-weight="bold" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">r</text>
+<text x="408.80" y="406.70" fill="#595959" textLength="50.40" lengthAdjust="spacing" xml:space="preserve">rename</text>
+<text x="484.40" y="406.70" fill="#000000" font-weight="bold" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">d</text>
+<text x="501.20" y="406.70" fill="#595959" textLength="33.60" lengthAdjust="spacing" xml:space="preserve">kill</text>
+<text x="560.00" y="406.70" fill="#000000" font-weight="bold" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">s</text>
+<text x="576.80" y="406.70" fill="#595959" textLength="67.20" lengthAdjust="spacing" xml:space="preserve">sessions</text>
+<text x="669.20" y="406.70" fill="#000000" font-weight="bold" textLength="16.80" lengthAdjust="spacing" xml:space="preserve">gr</text>
+<text x="694.40" y="406.70" fill="#595959" textLength="58.80" lengthAdjust="spacing" xml:space="preserve">refresh</text>
+<text x="778.40" y="406.70" fill="#000000" font-weight="bold" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">q</text>
+<text x="795.20" y="406.70" fill="#595959" textLength="33.60" lengthAdjust="spacing" xml:space="preserve">quit</text>
+
+
+
+<text x="30.80" y="448.70" fill="#000000" font-weight="bold" textLength="42.00" lengthAdjust="spacing" xml:space="preserve">C-c j</text>
+<text x="81.20" y="448.70" fill="#595959" textLength="100.80" lengthAdjust="spacing" xml:space="preserve">switch agent</text>
+<text x="207.20" y="448.70" fill="#000000" font-weight="bold" textLength="109.20" lengthAdjust="spacing" xml:space="preserve">C-c n / C-c p</text>
+<text x="324.80" y="448.70" fill="#595959" textLength="176.40" lengthAdjust="spacing" xml:space="preserve">next / previous agent</text>
+<text x="526.40" y="448.70" fill="#000000" font-weight="bold" textLength="42.00" lengthAdjust="spacing" xml:space="preserve">C-c x</text>
+<text x="576.80" y="448.70" fill="#595959" textLength="151.20" lengthAdjust="spacing" xml:space="preserve">archive this agent</text>
+
+<text x="30.80" y="469.70" fill="#000000" font-weight="bold" textLength="42.00" lengthAdjust="spacing" xml:space="preserve">C-c a</text>
+<text x="81.20" y="469.70" fill="#595959" textLength="75.60" lengthAdjust="spacing" xml:space="preserve">dashboard</text>
+<text x="182.00" y="469.70" fill="#000000" font-weight="bold" textLength="42.00" lengthAdjust="spacing" xml:space="preserve">C-c s</text>
+<text x="232.40" y="469.70" fill="#595959" textLength="109.20" lengthAdjust="spacing" xml:space="preserve">past sessions</text>
+<text x="366.80" y="469.70" fill="#000000" font-weight="bold" textLength="75.60" lengthAdjust="spacing" xml:space="preserve">M-h/j/k/l</text>
+<text x="450.80" y="469.70" fill="#595959" textLength="58.80" lengthAdjust="spacing" xml:space="preserve">windows</text>
+<text x="534.80" y="469.70" fill="#000000" font-weight="bold" textLength="75.60" lengthAdjust="spacing" xml:space="preserve">M-v / M-b</text>
+<text x="618.80" y="469.70" fill="#595959" textLength="42.00" lengthAdjust="spacing" xml:space="preserve">split</text>
+<rect x="0.00" y="0.00" width="1086.40" height="31.50" fill="#e9f0fb"/>
+
+<text x="22.40" y="19.95" fill="#3d4b66" textLength="613.20" lengthAdjust="spacing" xml:space="preserve"> ◆ 1 needs you   ✗ 1 failed   ● 2 working   ○ 1 ready   today's agents: 5</text>
+<text x="635.60" y="19.95" fill="#595959" textLength="176.40" lengthAdjust="spacing" xml:space="preserve">   1 archived (shown)</text>
+<rect x="0.00" y="486.50" width="1086.40" height="31.50" fill="#efe9f8"/>
+
+<text x="22.40" y="506.45" fill="#4b4464" textLength="100.80" lengthAdjust="spacing" xml:space="preserve"> N  *agents*</text>
+</g>
+</svg>

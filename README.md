@@ -4,6 +4,26 @@ A separate Emacs configuration for running many AI coding agents side by side. I
 
 It runs its own Emacs server (`agents`), so it never touches your main Emacs.
 
+## Screenshots
+
+The dashboard and the agent view are staged with demo content (no real sessions); the code and markdown views are real buffers. They are SVGs written by `lisp/agents-svg.el`, because the macOS build of Emacs cannot export frames.
+
+![The agent dashboard](docs/screenshots/dashboard.svg)
+
+![An agent buffer](docs/screenshots/agent.svg)
+
+![Go with tree-sitter highlighting](docs/screenshots/code.svg)
+
+![Markdown](docs/screenshots/markdown.svg)
+
+To regenerate them, run this in the running session:
+
+```sh
+emacsclient -s agents --eval '(load "/path/to/emacs-agents/docs/screenshots.el" nil t)'
+```
+
+`agents-svg-export-buffer` also works on any buffer: it takes a buffer, a file, and optional `:beg`, `:end`, `:cols`, `:header` and `:mode-line`.
+
 ## Requirements
 
 - Emacs 31 (the config uses `defvar-keymap`, `mode-line-format-right-align`, `buffer-match-p` and other recent features)
@@ -63,6 +83,8 @@ On macOS, if `emacs` is not on your `PATH`, use `/Applications/Emacs.app/Content
 - `init.el`: elpaca bootstrap, packages, agent-shell settings, mode line, key bindings
 - `lisp/agents-dashboard.el`: the live dashboard, switcher, cycling and archiving
 - `lisp/agents-sessions.el`: browser for past sessions
+- `lisp/agents-svg.el`: exports a buffer, faces included, as an SVG
+- `docs/`: the screenshot script (`screenshots.el`), its demo Go file, and the generated SVGs
 - `bin/emacs-agents`: launcher
 - `var/`, `elpaca/`, `eln-cache/`: generated, not tracked
 - `history`, `agent/`, `.agent-shell/`: prompt history and conversation transcripts, not tracked (private)

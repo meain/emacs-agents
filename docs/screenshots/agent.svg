@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 969 518" width="969" height="518" font-family="Victor Mono, Menlo, 'DejaVu Sans Mono', monospace" font-size="14">
+<rect width="969" height="518" rx="8" fill="#ffffff"/>
+<clipPath id="w"><rect width="969" height="518" rx="8"/></clipPath>
+<g clip-path="url(#w)">
+<rect x="22.40" y="56.00" width="33.60" height="21.00" fill="#dce8fb"/>
+<text x="22.40" y="70.70" fill="#2f4468" font-weight="bold" textLength="33.60" lengthAdjust="spacing" xml:space="preserve"> Me </text>
+
+<text x="22.40" y="91.70" fill="#000000" textLength="621.60" lengthAdjust="spacing" xml:space="preserve">  Add retries with backoff to the webhook sender and cover it with a test.</text>
+
+
+<rect x="22.40" y="119.00" width="67.20" height="21.00" fill="#eadff7"/>
+<text x="22.40" y="133.70" fill="#4a3668" font-weight="bold" textLength="67.20" lengthAdjust="spacing" xml:space="preserve"> Claude </text>
+
+<text x="22.40" y="154.70" fill="#000000" textLength="462.00" lengthAdjust="spacing" xml:space="preserve">  I'll read how the sender is wired before changing it.</text>
+
+<text x="39.20" y="175.70" fill="#595959" textLength="294.00" lengthAdjust="spacing" xml:space="preserve">▶ ✓ Read internal/webhook/sender.go</text>
+
+<text x="39.20" y="196.70" fill="#595959" textLength="294.00" lengthAdjust="spacing" xml:space="preserve">▶ ✓ Edit internal/webhook/sender.go</text>
+
+<text x="39.20" y="217.70" fill="#595959" textLength="319.20" lengthAdjust="spacing" xml:space="preserve">▶ ✓ Run go test ./internal/webhook/...</text>
+
+
+
+<text x="22.40" y="259.70" fill="#000000" textLength="882.00" lengthAdjust="spacing" xml:space="preserve">  The sender now retries up to five times with exponential backoff and jitter. A 4xx response (other than</text>
+
+<text x="22.40" y="280.70" fill="#000000" textLength="890.40" lengthAdjust="spacing" xml:space="preserve">  429) counts as permanent and is not retried. I added TestSenderRetries and TestSenderGivesUp; both pass.</text>
+
+
+<rect x="22.40" y="308.00" width="33.60" height="21.00" fill="#dce8fb"/>
+<text x="22.40" y="322.70" fill="#2f4468" font-weight="bold" textLength="33.60" lengthAdjust="spacing" xml:space="preserve"> Me </text>
+
+<text x="22.40" y="343.70" fill="#000000" textLength="310.80" lengthAdjust="spacing" xml:space="preserve">  Also log each retry at debug level.</text>
+
+
+<rect x="22.40" y="371.00" width="67.20" height="21.00" fill="#eadff7"/>
+<text x="22.40" y="385.70" fill="#4a3668" font-weight="bold" textLength="67.20" lengthAdjust="spacing" xml:space="preserve"> Claude </text>
+
+<text x="39.20" y="406.70" fill="#595959" textLength="294.00" lengthAdjust="spacing" xml:space="preserve">▶ ● Edit internal/webhook/sender.go</text>
+
+<text x="22.40" y="427.70" fill="#000000" textLength="756.00" lengthAdjust="spacing" xml:space="preserve">  Logging one line per attempt, with the attempt number and the delay before the next try.</text>
+
+
+
+<text x="39.20" y="469.70" fill="#595959" textLength="16.80" lengthAdjust="spacing" xml:space="preserve">❯ </text>
+<text x="56.00" y="469.70" fill="#000000" textLength="260.40" lengthAdjust="spacing" xml:space="preserve">Now run the whole package suite</text>
+<rect x="0.00" y="0.00" width="968.80" height="31.50" fill="#e9f0fb"/>
+
+<text x="22.40" y="19.95" fill="#3d4b66" textLength="394.80" lengthAdjust="spacing" xml:space="preserve"> Claude  ·  billing-api  ·  Add webhook retries</text>
+<rect x="0.00" y="486.50" width="968.80" height="31.50" fill="#efe9f8"/>
+
+<text x="22.40" y="506.45" fill="#4b4464" textLength="285.60" lengthAdjust="spacing" xml:space="preserve"> I    Sonnet 5.5 · 64k/1m (6%)  ░░</text>
+</g>
+</svg>

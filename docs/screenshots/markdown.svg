@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 868 676" width="868" height="676" font-family="Victor Mono, Menlo, 'DejaVu Sans Mono', monospace" font-size="14">
+<rect width="868" height="676" rx="8" fill="#ffffff"/>
+<clipPath id="w"><rect width="868" height="676" rx="8"/></clipPath>
+<g clip-path="url(#w)">
+
+<text x="22.40" y="39.20" fill="#595959" textLength="16.80" lengthAdjust="spacing" xml:space="preserve"># </text>
+<text x="39.20" y="39.20" fill="#000000" font-weight="bold" textLength="193.20" lengthAdjust="spacing" xml:space="preserve">Emacs Agents cheatsheet</text>
+
+
+
+<text x="22.40" y="81.20" fill="#000000" textLength="67.20" lengthAdjust="spacing" xml:space="preserve">Launch: </text>
+<text x="89.60" y="81.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="98.00" y="81.20" fill="#005f5f" textLength="294.00" lengthAdjust="spacing" xml:space="preserve">~/dev/emacs-agents/bin/emacs-agents</text>
+<text x="392.00" y="81.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="400.40" y="81.20" fill="#000000" textLength="428.40" lengthAdjust="spacing" xml:space="preserve"> (reuses the running instance, opens a new frame on</text>
+
+<text x="22.40" y="102.20" fill="#000000" textLength="126.00" lengthAdjust="spacing" xml:space="preserve">the dashboard).</text>
+
+<text x="22.40" y="123.20" fill="#000000" textLength="210.00" lengthAdjust="spacing" xml:space="preserve">Talk to it from a shell: </text>
+<text x="232.40" y="123.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="240.80" y="123.20" fill="#005f5f" textLength="302.40" lengthAdjust="spacing" xml:space="preserve">emacsclient -s agents --eval '(...)'</text>
+<text x="543.20" y="123.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="551.60" y="123.20" fill="#000000" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">.</text>
+
+
+
+<text x="22.40" y="165.20" fill="#000000" textLength="621.60" lengthAdjust="spacing" xml:space="preserve">Vim only: everything is evil. The mode line starts with the state letter (</text>
+<text x="644.00" y="165.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="652.40" y="165.20" fill="#005f5f" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">I</text>
+<text x="660.80" y="165.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="669.20" y="165.20" fill="#000000" textLength="75.60" lengthAdjust="spacing" xml:space="preserve"> insert, </text>
+<text x="744.80" y="165.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="753.20" y="165.20" fill="#005f5f" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">N</text>
+<text x="761.60" y="165.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="770.00" y="165.20" fill="#000000" textLength="67.20" lengthAdjust="spacing" xml:space="preserve"> normal,</text>
+
+<text x="22.40" y="186.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="30.80" y="186.20" fill="#005f5f" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">V</text>
+<text x="39.20" y="186.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="47.60" y="186.20" fill="#000000" textLength="84.00" lengthAdjust="spacing" xml:space="preserve"> visual). </text>
+<text x="131.60" y="186.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="140.00" y="186.20" fill="#005f5f" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">M</text>
+<text x="148.40" y="186.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="156.80" y="186.20" fill="#000000" textLength="92.40" lengthAdjust="spacing" xml:space="preserve"> is Option.</text>
+
+
+
+<text x="22.40" y="228.20" fill="#595959" textLength="25.20" lengthAdjust="spacing" xml:space="preserve">## </text>
+<text x="47.60" y="228.20" fill="#624416" font-weight="bold" textLength="50.40" lengthAdjust="spacing" xml:space="preserve">Global</text>
+
+
+
+<text x="22.40" y="270.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">-</text>
+<text x="39.20" y="270.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="47.60" y="270.20" fill="#005f5f" textLength="42.00" lengthAdjust="spacing" xml:space="preserve">C-c a</text>
+<text x="89.60" y="270.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="98.00" y="270.20" fill="#000000" textLength="84.00" lengthAdjust="spacing" xml:space="preserve"> dashboard</text>
+
+<text x="22.40" y="291.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">-</text>
+<text x="39.20" y="291.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="47.60" y="291.20" fill="#005f5f" textLength="42.00" lengthAdjust="spacing" xml:space="preserve">C-c j</text>
+<text x="89.60" y="291.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="98.00" y="291.20" fill="#000000" textLength="352.80" lengthAdjust="spacing" xml:space="preserve"> switch agent by name (blocked ones first)</text>
+
+<text x="22.40" y="312.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">-</text>
+<text x="39.20" y="312.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="47.60" y="312.20" fill="#005f5f" textLength="42.00" lengthAdjust="spacing" xml:space="preserve">C-c n</text>
+<text x="89.60" y="312.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="98.00" y="312.20" fill="#000000" textLength="25.20" lengthAdjust="spacing" xml:space="preserve"> / </text>
+<text x="123.20" y="312.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="131.60" y="312.20" fill="#005f5f" textLength="42.00" lengthAdjust="spacing" xml:space="preserve">C-c p</text>
+<text x="173.60" y="312.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="182.00" y="312.20" fill="#000000" textLength="310.80" lengthAdjust="spacing" xml:space="preserve"> next / previous agent (stable order)</text>
+
+<text x="22.40" y="333.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">-</text>
+<text x="39.20" y="333.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="47.60" y="333.20" fill="#005f5f" textLength="42.00" lengthAdjust="spacing" xml:space="preserve">C-c x</text>
+<text x="89.60" y="333.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="98.00" y="333.20" fill="#000000" textLength="218.40" lengthAdjust="spacing" xml:space="preserve"> archive the current agent</text>
+
+<text x="22.40" y="354.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">-</text>
+<text x="39.20" y="354.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="47.60" y="354.20" fill="#005f5f" textLength="42.00" lengthAdjust="spacing" xml:space="preserve">C-c s</text>
+<text x="89.60" y="354.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="98.00" y="354.20" fill="#000000" textLength="117.60" lengthAdjust="spacing" xml:space="preserve"> past sessions</text>
+
+<text x="22.40" y="375.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">-</text>
+<text x="39.20" y="375.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="47.60" y="375.20" fill="#005f5f" textLength="25.20" lengthAdjust="spacing" xml:space="preserve">M-h</text>
+<text x="72.80" y="375.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="89.60" y="375.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="98.00" y="375.20" fill="#005f5f" textLength="25.20" lengthAdjust="spacing" xml:space="preserve">M-j</text>
+<text x="123.20" y="375.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="140.00" y="375.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="148.40" y="375.20" fill="#005f5f" textLength="25.20" lengthAdjust="spacing" xml:space="preserve">M-k</text>
+<text x="173.60" y="375.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="190.40" y="375.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="198.80" y="375.20" fill="#005f5f" textLength="25.20" lengthAdjust="spacing" xml:space="preserve">M-l</text>
+<text x="224.00" y="375.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="232.40" y="375.20" fill="#000000" textLength="294.00" lengthAdjust="spacing" xml:space="preserve"> move between splits (wraps around)</text>
+
+<text x="22.40" y="396.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">-</text>
+<text x="39.20" y="396.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="47.60" y="396.20" fill="#005f5f" textLength="25.20" lengthAdjust="spacing" xml:space="preserve">M-v</text>
+<text x="72.80" y="396.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="81.20" y="396.20" fill="#000000" textLength="117.60" lengthAdjust="spacing" xml:space="preserve"> split right, </text>
+<text x="198.80" y="396.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="207.20" y="396.20" fill="#005f5f" textLength="25.20" lengthAdjust="spacing" xml:space="preserve">M-b</text>
+<text x="232.40" y="396.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="240.80" y="396.20" fill="#000000" textLength="344.40" lengthAdjust="spacing" xml:space="preserve"> split below (the new window takes focus)</text>
+
+<text x="22.40" y="417.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">-</text>
+<text x="39.20" y="417.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="47.60" y="417.20" fill="#005f5f" textLength="25.20" lengthAdjust="spacing" xml:space="preserve">M-i</text>
+<text x="72.80" y="417.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="81.20" y="417.20" fill="#000000" textLength="453.60" lengthAdjust="spacing" xml:space="preserve"> imenu (jump to a heading or definition in the buffer)</text>
+
+<text x="22.40" y="438.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">-</text>
+<text x="39.20" y="438.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="47.60" y="438.20" fill="#005f5f" textLength="126.00" lengthAdjust="spacing" xml:space="preserve">M-x agent-shell</text>
+<text x="173.60" y="438.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="182.00" y="438.20" fill="#000000" textLength="394.80" lengthAdjust="spacing" xml:space="preserve"> start or reuse an agent in the current project</text>
+
+<text x="22.40" y="459.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">-</text>
+<text x="39.20" y="459.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="47.60" y="459.20" fill="#005f5f" textLength="159.60" lengthAdjust="spacing" xml:space="preserve">C-u M-x agent-shell</text>
+<text x="207.20" y="459.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="215.60" y="459.20" fill="#000000" textLength="168.00" lengthAdjust="spacing" xml:space="preserve"> force a new agent; </text>
+<text x="383.60" y="459.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="392.00" y="459.20" fill="#005f5f" textLength="193.20" lengthAdjust="spacing" xml:space="preserve">C-u C-u M-x agent-shell</text>
+<text x="585.20" y="459.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="593.60" y="459.20" fill="#000000" textLength="193.20" lengthAdjust="spacing" xml:space="preserve"> pick an existing agent</text>
+
+
+
+<text x="22.40" y="501.20" fill="#595959" textLength="25.20" lengthAdjust="spacing" xml:space="preserve">## </text>
+<text x="47.60" y="501.20" fill="#624416" font-weight="bold" textLength="92.40" lengthAdjust="spacing" xml:space="preserve">Dashboard (</text>
+<text x="140.00" y="501.20" fill="#595959" font-weight="bold" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="148.40" y="501.20" fill="#005f5f" font-weight="bold" textLength="67.20" lengthAdjust="spacing" xml:space="preserve">*agents*</text>
+<text x="215.60" y="501.20" fill="#595959" font-weight="bold" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="224.00" y="501.20" fill="#624416" font-weight="bold" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">)</text>
+
+
+
+<text x="22.40" y="543.20" fill="#000000" textLength="806.40" lengthAdjust="spacing" xml:space="preserve">Normal state, most urgent agent first: blocked, failed, busy, ready. The same keys are listed at</text>
+
+<text x="22.40" y="564.20" fill="#000000" textLength="210.00" lengthAdjust="spacing" xml:space="preserve">the bottom of the buffer.</text>
+
+
+
+<text x="22.40" y="606.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">-</text>
+<text x="39.20" y="606.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="47.60" y="606.20" fill="#005f5f" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">j</text>
+<text x="56.00" y="606.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="64.40" y="606.20" fill="#000000" textLength="25.20" lengthAdjust="spacing" xml:space="preserve"> / </text>
+<text x="89.60" y="606.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="98.00" y="606.20" fill="#005f5f" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">k</text>
+<text x="106.40" y="606.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="114.80" y="606.20" fill="#000000" textLength="58.80" lengthAdjust="spacing" xml:space="preserve"> move, </text>
+<text x="173.60" y="606.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="182.00" y="606.20" fill="#005f5f" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">/</text>
+<text x="190.40" y="606.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="207.20" y="606.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="215.60" y="606.20" fill="#005f5f" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">n</text>
+<text x="224.00" y="606.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="240.80" y="606.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="249.20" y="606.20" fill="#005f5f" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">N</text>
+<text x="257.60" y="606.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="266.00" y="606.20" fill="#000000" textLength="168.00" lengthAdjust="spacing" xml:space="preserve"> search (plain evil)</text>
+
+<text x="22.40" y="627.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">-</text>
+<text x="39.20" y="627.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="47.60" y="627.20" fill="#005f5f" textLength="25.20" lengthAdjust="spacing" xml:space="preserve">RET</text>
+<text x="72.80" y="627.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="81.20" y="627.20" fill="#000000" textLength="33.60" lengthAdjust="spacing" xml:space="preserve"> or </text>
+<text x="114.80" y="627.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="123.20" y="627.20" fill="#005f5f" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">o</text>
+<text x="131.60" y="627.20" fill="#595959" textLength="8.40" lengthAdjust="spacing" xml:space="preserve">`</text>
+<text x="140.00" y="627.20" fill="#000000" textLength="520.80" lengthAdjust="spacing" xml:space="preserve"> open the agent (lands on the pending prompt if it is blocked)</text>
+<rect x="0.00" y="644.00" width="868.00" height="31.50" fill="#efe9f8"/>
+
+<text x="22.40" y="663.95" fill="#4b4464" textLength="142.80" lengthAdjust="spacing" xml:space="preserve"> N  cheatsheet.md</text>
+</g>
+</svg>
