@@ -254,6 +254,8 @@
 (global-set-key (kbd "M-l") #'windmove-right)
 (global-set-key (kbd "M-v") #'agents-split-right)
 (global-set-key (kbd "M-b") #'agents-split-below)
+;; M-i: jump to a heading or definition in the buffer (vertico completes it).
+(global-set-key (kbd "M-i") #'imenu)
 
 (use-package vertico :demand t :config (vertico-mode 1))
 (use-package orderless
