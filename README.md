@@ -40,7 +40,7 @@ This repo is a complete Emacs init directory, so it is used with `--init-directo
 - Clone the repo anywhere.
 
   ```sh
-  git clone <repo-url> ~/dev/emacs-agents
+  git clone git@github.com:meain/emacs-agents.git ~/dev/emacs-agents
   cd ~/dev/emacs-agents
   ```
 
