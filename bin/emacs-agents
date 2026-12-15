@@ -1,0 +1,13 @@
+#!/bin/sh
+# Launch the separate "agents" Emacs (agent-shell dashboard); reuse it if already running.
+set -e
+
+dir="${EMACS_AGENTS_DIR:-$(cd "$(dirname "$0")/.." && pwd)}"
+
+# Already running: open a new frame on its dashboard instead of a second instance.
+if emacsclient -s agents --eval t >/dev/null 2>&1; then
+	exec emacsclient -s agents -c -n --eval '(agents-dashboard)'
+fi
+
+mkdir -p "$dir/var"
+nohup emacs --init-directory "$dir" "$@" >"$dir/var/launch.log" 2>&1 &

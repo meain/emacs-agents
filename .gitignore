@@ -1,0 +1,8 @@
+elpaca/
+var/
+eln-cache/
+*.elc
+# Prompt history and conversation transcripts are private session data.
+history
+agent/
+.agent-shell/
