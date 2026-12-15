@@ -179,6 +179,41 @@
   (markdown-fontify-code-blocks-natively t)
   (markdown-hide-markup nil))
 
+;;;; Tree-sitter
+
+;; Emacs ships the tree-sitter support; the grammars are separate shared
+;; libraries, compiled on demand into tree-sitter/ here (needs git and a C
+;; compiler; the directory is git-ignored).  `treesit-auto' swaps the classic major modes for their
+;; -ts-mode versions and offers to install a missing grammar the first time
+;; you open that kind of file.
+(setq treesit-font-lock-level 4)
+
+(use-package treesit-auto
+  :demand t
+  :custom
+  (treesit-auto-install 'prompt)
+  :config
+  (treesit-auto-add-to-auto-mode-alist 'all)
+  (global-treesit-auto-mode 1))
+
+(defvar agents-treesit-languages
+  '(go gomod json yaml bash python typescript tsx javascript rust css toml dockerfile)
+  "Grammars `agents-treesit-install-grammars' installs.")
+
+(defun agents-treesit-install-grammars ()
+  "Install the grammars in `agents-treesit-languages' that are missing."
+  (interactive)
+  (setq treesit-language-source-alist (treesit-auto--build-treesit-source-alist))
+  (dolist (lang agents-treesit-languages)
+    (unless (treesit-language-available-p lang)
+      (message "Installing tree-sitter grammar: %s" lang)
+      (condition-case err
+          (treesit-install-language-grammar lang)
+        (error (message "Could not install %s: %s" lang (error-message-string err))))))
+  (message "Tree-sitter grammars: %s"
+           (mapconcat (lambda (l) (format "%s %s" l (if (treesit-language-available-p l) "ok" "missing")))
+                      agents-treesit-languages ", ")))
+
 ;; Inline completion for the prompt and elisp buffers.
 (use-package corfu
   :demand t
