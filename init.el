@@ -214,6 +214,41 @@
            (mapconcat (lambda (l) (format "%s %s" l (if (treesit-language-available-p l) "ok" "missing")))
                       agents-treesit-languages ", ")))
 
+;;;; LSP
+
+;; Eglot ships with Emacs.  It starts only when a server for the file's
+;; language is on PATH (`eglot--guess-contact' finds out, quietly), so
+;; opening a file with no server installed does nothing and says nothing.
+(defun agents--eglot-maybe ()
+  "Start Eglot in this buffer if a language server for it is installed."
+  (when (and buffer-file-name
+             (ignore-errors (eglot--guess-contact)))
+    (eglot-ensure)))
+
+(use-package eglot
+  :ensure nil
+  :commands (eglot eglot-ensure)
+  :hook ((go-ts-mode go-mod-ts-mode python-ts-mode typescript-ts-mode tsx-ts-mode
+          js-ts-mode rust-ts-mode bash-ts-mode yaml-ts-mode json-ts-mode
+          css-ts-mode dockerfile-ts-mode)
+         . agents--eglot-maybe)
+  :custom
+  (eglot-autoshutdown t)                    ; stop the server with its last buffer
+  (eglot-events-buffer-config '(:size 0))   ; no growing protocol log
+  (eglot-send-changes-idle-time 0.3)
+  :config
+  ;; Vim keys in buffers Eglot manages.  gd (definition), gD (other window)
+  ;; and the rest of evil's xref bindings already work through Eglot.
+  (with-eval-after-load 'evil
+    (evil-define-key 'normal eglot-mode-map
+      "gr" #'xref-find-references
+      "ga" #'eglot-code-actions
+      "K"  #'eldoc-doc-buffer))
+  (define-key eglot-mode-map (kbd "C-c l r") #'eglot-rename)
+  (define-key eglot-mode-map (kbd "C-c l a") #'eglot-code-actions)
+  (define-key eglot-mode-map (kbd "C-c l f") #'eglot-format)
+  (define-key eglot-mode-map (kbd "C-c l d") #'eldoc-doc-buffer))
+
 ;; Inline completion for the prompt and elisp buffers.
 (use-package corfu
   :demand t
