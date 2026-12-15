@@ -126,6 +126,17 @@
   "d"   #'agents-dashboard
   "q"   #'quit-window)
 
+;; Vim only: `g' is evil's prefix, so reload and the rest move under it;
+;; `/' is the filter here (the list is short, search adds nothing).
+(with-eval-after-load 'evil
+  (evil-define-key 'normal agents-sessions-mode-map
+    (kbd "RET") #'agents-sessions-resume
+    "gt" #'agents-sessions-view
+    "/"  #'agents-sessions-filter
+    "gr" #'agents-sessions-reload
+    "gd" #'agents-dashboard
+    "q"  #'quit-window))
+
 (define-derived-mode agents-sessions-mode tabulated-list-mode "Sessions"
   "Major mode for browsing past agent sessions."
   (setq tabulated-list-format
@@ -133,7 +144,7 @@
         tabulated-list-padding 1
         tabulated-list-sort-key nil
         tabulated-list-entries #'agents-sessions--entries
-        header-line-format '(:eval (format " Past sessions%s   RET resume · v transcript · / filter · d dashboard"
+        header-line-format '(:eval (format " Past sessions%s   RET resume · gt transcript · / filter · gr reload · gd dashboard · q close"
                                            (if agents-sessions--filter
                                                (format "  [filter: %s]" agents-sessions--filter)
                                              ""))))

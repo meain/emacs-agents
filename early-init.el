@@ -13,6 +13,11 @@
 
 ;; Native compilation: quiet, async.
 (setq native-comp-async-report-warnings-errors 'silent)
+;; Advising a primitive (evil does, for `select-window') makes Emacs compile
+;; a trampoline, and clang rejects the macOS version this system reports
+;; ("-mmacosx-version-min=18.0").  Pin a version it accepts.
+(unless (getenv "MACOSX_DEPLOYMENT_TARGET")
+  (setenv "MACOSX_DEPLOYMENT_TARGET" "15.0"))
 
 ;; Keep everything this config writes out of the repo and out of the
 ;; regular Emacs config: caches go to `var/' under this directory.

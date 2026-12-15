@@ -122,7 +122,10 @@
   (setq mode-line-right-align-edge 'right-margin)
   (setq-default
    mode-line-format
-   '(" " (:eval (if (derived-mode-p 'agent-shell-mode) "" "%b"))
+   '(" " (:eval (if (bound-and-true-p evil-local-mode)
+                    (concat (upcase (substring (symbol-name evil-state) 0 1)) " ")
+                  ""))
+     (:eval (if (derived-mode-p 'agent-shell-mode) "" "%b"))
      (:eval (if (and buffer-file-name (buffer-modified-p)) " •" ""))
      (:eval (let ((info (if (derived-mode-p 'agent-shell-mode)
                             (agents--mode-info)
@@ -169,6 +172,13 @@
   :config
   (spacious-padding-mode 1))
 
+;; Syntax highlighting for .md files (the cheatsheet and the like).
+(use-package markdown-mode
+  :mode ("\\.md\\'" . markdown-mode)
+  :custom
+  (markdown-fontify-code-blocks-natively t)
+  (markdown-hide-markup nil))
+
 ;; Inline completion for the prompt and elisp buffers.
 (use-package corfu
   :demand t
@@ -200,16 +210,50 @@
   :custom
   (evil-want-keybinding nil)
   (evil-want-C-u-scroll t)
+  (evil-want-Y-yank-to-eol t)
   (evil-undo-system 'undo-redo)
+  ;; The state shows in the mode line (a single letter), so no echo-area
+  ;; "-- INSERT --" chatter.
+  (evil-echo-state nil)
+  ;; Our own mode line carries the state letter; evil's built-in tag would
+  ;; copy the format into every buffer as a local value.
+  (evil-mode-line-format nil)
+  (evil-split-window-below t)
+  (evil-vsplit-window-right t)
   :config
   (evil-mode 1)
-  ;; Our own special buffers use plain keys, not vi states.
+  ;; Agent buffers open ready to type (insert); ESC drops to normal for
+  ;; moving through the transcript with j/k, C-d/C-u, gg/G, / and so on,
+  ;; and i/a/A/o gets you back to the prompt.  evil-collection adds the
+  ;; agent-shell keys: y/n/! answer a permission prompt, RET toggles a
+  ;; fold or submits, gs cycles the session mode, gx interrupts, go jumps
+  ;; to the other agent, gc composes in a separate buffer.
+  (evil-set-initial-state 'agent-shell-mode 'insert)
+  ;; Vim only: our own list buffers use normal state too, with their own
+  ;; keys defined in lisp/ (j/k and the other motions stay evil's).
   (dolist (mode '(agents-dashboard-mode agents-sessions-mode))
-    (evil-set-initial-state mode 'emacs)))
+    (evil-set-initial-state mode 'normal)))
 
 (use-package evil-collection
   :after evil
   :config (evil-collection-init))
+
+;;;; Windows
+
+;; M-h/j/k/l move between splits, M-v splits to the right, M-b splits
+;; below (the new window takes focus, like vim).  Bound globally; evil's
+;; states leave these keys alone.
+(setq windmove-wrap-around t)
+(defun agents-split-right () "Split to the right and focus the new window."
+       (interactive) (select-window (split-window-right)))
+(defun agents-split-below () "Split below and focus the new window."
+       (interactive) (select-window (split-window-below)))
+(global-set-key (kbd "M-h") #'windmove-left)
+(global-set-key (kbd "M-j") #'windmove-down)
+(global-set-key (kbd "M-k") #'windmove-up)
+(global-set-key (kbd "M-l") #'windmove-right)
+(global-set-key (kbd "M-v") #'agents-split-right)
+(global-set-key (kbd "M-b") #'agents-split-below)
 
 (use-package vertico :demand t :config (vertico-mode 1))
 (use-package orderless
@@ -248,6 +292,14 @@
   (agent-shell-thought-process-expand-by-default nil)
   :hook (agent-shell-mode . agents--compact-buffer)
   :config
+  ;; Vim only: in insert state evil makes RET insert a newline, so bind it
+  ;; to submit (queues while the agent is busy).  S-RET and C-j add a
+  ;; newline to the prompt.
+  (evil-define-key 'insert agent-shell-mode-map
+    (kbd "RET") #'agent-shell-submit
+    (kbd "<return>") #'agent-shell-submit
+    (kbd "S-<return>") #'newline
+    (kbd "C-j") #'newline)
   ;; Mode line info for agent buffers: model, context, the session mode
   ;; only when it is not Auto, and the busy indicator last (it changes
   ;; width, so nothing may follow it).
@@ -321,8 +373,17 @@
 (autoload 'agents-dashboard "agents-dashboard" "Show the agent dashboard." t)
 (autoload 'agents-sessions "agents-sessions" "Browse past agent sessions." t)
 
+(autoload 'agents-switch "agents-dashboard" "Pick an agent by name." t)
+(autoload 'agents-next "agents-dashboard" "Go to the next agent." t)
+(autoload 'agents-previous "agents-dashboard" "Go to the previous agent." t)
+(autoload 'agents-archive "agents-dashboard" "Archive the current agent." t)
+
 (global-set-key (kbd "C-c a") #'agents-dashboard)
 (global-set-key (kbd "C-c s") #'agents-sessions)
+(global-set-key (kbd "C-c j") #'agents-switch)
+(global-set-key (kbd "C-c n") #'agents-next)
+(global-set-key (kbd "C-c p") #'agents-previous)
+(global-set-key (kbd "C-c x") #'agents-archive)
 
 ;; Land on the dashboard once everything is installed and loaded.
 (add-hook 'elpaca-after-init-hook
