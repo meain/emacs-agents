@@ -344,8 +344,20 @@
     (when (derived-mode-p 'agent-shell-mode)
       (setq header-line-format '(" " (:eval (agents--header-title))))))
   (advice-add 'agent-shell--update-header-and-mode-line :after #'agents--set-header)
+  (defun agents--keep-point-visible ()
+    "Bring the cursor line back on screen if typing left it out of view.
+agent-shell restores the window start for a reader scrolled back when it
+rerenders above the prompt, which can leave the prompt below the visible
+area (under the mode line).  Runs on typing, not on every command, so
+scrolling away with the trackpad still works."
+    (let ((win (selected-window)))
+      (when (and (eq (window-buffer win) (current-buffer))
+                 (not (pos-visible-in-window-p (point) win nil)))
+        (recenter -2))))
   (defun agents--compact-buffer ()
     "Trim the spacing around an agent-shell buffer."
+    (add-hook 'post-self-insert-hook #'agents--keep-point-visible nil t)
+    (add-hook 'evil-insert-state-entry-hook #'agents--keep-point-visible nil t)
     (setq-local line-spacing 0
                 left-margin-width 0
                 right-margin-width 0

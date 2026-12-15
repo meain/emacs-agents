@@ -2,10 +2,9 @@
 
 ;;; Commentary:
 ;; A separate Emacs configuration for working with AI agents through
-;; agent-shell.  Launch with `,emacs-agents' (or
-;; `emacs --init-directory ~/.dotfiles/emacs-agents/.config/emacs-agents').
-;; Packages are managed by elpaca (bootstrapped in init.el), so package.el
-;; stays off.
+;; agent-shell.  Launch with `bin/emacs-agents' (or
+;; `emacs --init-directory <this directory>').  Packages are managed by
+;; elpaca (bootstrapped in init.el), so package.el stays off.
 
 ;;; Code:
 
