@@ -80,6 +80,7 @@ Everything is evil; there is no Emacs-state fallback. The mode line starts with 
 - `C-c s` past sessions
 - `M-h` `M-j` `M-k` `M-l` move between splits (wraps around)
 - `M-v` split right, `M-b` split below; the new window takes focus
+- `M-i` imenu: jump to a heading or definition in the buffer
 - `M-x agent-shell` start or reuse an agent for the current project; `C-u` forces a new one, `C-u C-u` picks an existing one
 
 ### Dashboard
@@ -115,6 +116,26 @@ Buffers open in insert state.
 - Normal: `j` `k` `C-d` `C-u` `gg` `G` `/` move through the transcript; `TAB` / `S-TAB` step through folds and buttons; `RET` toggles a fold or presses a button; `i` `a` `A` `o` return to the prompt
 - Normal, agent keys (from evil-collection): `y` / `n` / `!` answer a pending permission (`v` shows its diff), `gs` cycles the session mode, `gm` picks the mode, `gv` the model, `gx` interrupts, `go` goes to the other agent, `gc` composes in a separate buffer, `gq` opens the prompt queue, `gF` forks, `gr` reloads, `gt` opens the transcript, `gy` copies the session id
 
+## Editing code
+
+This is mainly an agent cockpit, but code and docs you open get decent basics.
+
+### Tree-sitter
+
+- Emacs 31 has tree-sitter built in; `treesit-auto` swaps the classic major modes for their `-ts-mode` versions (`go-ts-mode`, `python-ts-mode`, `yaml-ts-mode` and so on) and highlights at level 4.
+- Grammars are compiled into `tree-sitter/` here (git-ignored). This needs `git` and a C compiler, and network access.
+- The first time you open a file whose grammar is missing, Emacs asks whether to install it.
+- `M-x agents-treesit-install-grammars` installs the usual set at once: go, gomod, json, yaml, bash, python, typescript, tsx, javascript, rust, css, toml, dockerfile (about a minute and a half). Edit `agents-treesit-languages` to change the list.
+
+### LSP
+
+- Eglot (built into Emacs) starts on its own when a language server for the file is on `PATH`, and does nothing, quietly, when it is not. Install servers the usual way (for example `gopls`, `typescript-language-server`, `rust-analyzer`, `bash-language-server`, `yaml-language-server`); none are bundled.
+- It is hooked into the tree-sitter modes: go, go.mod, python, typescript, tsx, javascript, rust, bash, yaml, json, css and dockerfile.
+- The server stops with the last buffer that uses it, and the protocol log is off.
+- In normal state: `gd` definition, `gD` definition in another window, `gr` references, `ga` code actions, `K` documentation.
+- Anywhere in a managed buffer: `C-c l r` rename, `C-c l a` code actions, `C-c l f` format, `C-c l d` documentation.
+- Diagnostics show through Flymake.
+
 ## How the buffers are simplified
 
 The setup favours the conversation over the machinery. Everything below is a setting in `init.el`.
@@ -137,6 +158,7 @@ The setup favours the conversation over the machinery. Everything below is a set
 
 ## Customising
 
+- Languages: `agents-treesit-languages` for grammars, and the hook list in the `use-package eglot` block for LSP
 - Colors: the `custom-set-faces` block in `init.el` (header line, mode lines, chat labels)
 - Padding: `spacious-padding-widths` in `init.el`
 - Fewer or more details in agent buffers: the `agent-shell-*` options in the `use-package agent-shell` block
